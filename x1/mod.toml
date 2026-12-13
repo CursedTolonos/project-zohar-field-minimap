@@ -1,0 +1,5 @@
+id = "field-minimap"
+name = "Field Minimap"
+version = "1.0"
+game = "x1"
+description = "Replaces the field radar with a top-right map of walkable paths. Requires a Project Zohar build with field minimap support."

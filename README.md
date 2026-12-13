@@ -1,2 +1,31 @@
-# project-zohar-field-minimap
-A field minimap for Xenosaga Episodes I, II and III in Project Zohar. Includes all three mod packs.
+# Field Minimap for Project Zohar
+
+**[Download the latest mod pack](https://github.com/CursedTolonos/project-zohar-field-minimap/releases/latest)** · [Release history](https://github.com/CursedTolonos/project-zohar-field-minimap/releases) · [Report a problem](https://github.com/CursedTolonos/project-zohar-field-minimap/issues)
+
+Adds a top-right minimap during exploration in Xenosaga Episodes I, II, and III. It follows the party leader and shows nearby walkable floors and character markers. The white arrow shows your position and facing. In Episode I, the minimap replaces the original field radar and follows the game's **Radar Display** setting. Episode II also supports E.S. exploration.
+
+## Compatibility
+
+**Tested with the official [Project Zohar 0.1.3](https://github.com/OpokXeno/project-zohar/releases/tag/0.1.3) Windows build in all three episodes.** This download includes all three mod packs. No custom executable is needed. Version 0.1.2 and earlier lack minimap support.
+
+## Install
+
+1. Download and extract [project-zohar-field-minimap-v1.0.zip](https://github.com/CursedTolonos/project-zohar-field-minimap/releases/download/v1.0/project-zohar-field-minimap-v1.0.zip).
+2. In the Project Zohar launcher, open **Mods**, select your episode, and use **Open mods folder**.
+3. Copy the corresponding `.zpk` into that folder.
+
+   | Episode | File in the download | Destination |
+   | --- | --- | --- |
+   | I | `mods/x1/field-minimap.zpk` | `mods/x1/` |
+   | II | `mods/x2/field-minimap-x2.zpk` | `mods/x2/` |
+   | III | `mods/x3/field-minimap-x3.zpk` | `mods/x3/` |
+
+4. Enable **Field Minimap** in the launcher and start the episode. In Episode I, keep **Radar Display** enabled in the game's settings.
+
+To remove the minimap, disable **Field Minimap** in the launcher before starting the game.
+
+Mod packs by **CursedTolonos** for [Project Zohar](https://github.com/OpokXeno/project-zohar).
+
+## Follow updates
+
+Select **Watch → Custom → Releases** at the top of this repository to get updates for this mod. The [Episode I restoration builder](https://github.com/CursedTolonos/project-zohar-episode-i-restoration) has its own release page.
