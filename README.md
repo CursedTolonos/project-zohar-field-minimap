@@ -4,6 +4,16 @@
 
 Adds a top-right minimap during exploration in Xenosaga Episodes I, II, and III. It follows the party leader and shows nearby walkable floors and character markers. The white arrow shows your position and facing. In Episode I, the minimap replaces the original field radar and follows the game's **Radar Display** setting. Episode II also supports E.S. exploration.
 
+## Screenshots
+
+[![Episode III showing the minimap in the upper right with branching corridors, a white player arrow and yellow markers](screenshots/episode-3.png)](screenshots/episode-3.png)
+
+*Episode III — The white arrow shows which way you’re facing at the junction. Click any screenshot for a larger view.*
+
+| Episode I · On foot | Episode II · In an E.S. |
+|:---:|:---:|
+| [![Episode I showing the outline of a small room beside the player arrow](screenshots/episode-1.png)](screenshots/episode-1.png) | [![Episode II showing the minimap while piloting an E.S. on a city street](screenshots/episode-2.png)](screenshots/episode-2.png) |
+
 ## Compatibility
 
 **Tested with the official [Project Zohar 0.1.3](https://github.com/OpokXeno/project-zohar/releases/tag/0.1.3) Windows build in all three episodes.** This download includes all three mod packs. No custom executable is needed. Version 0.1.2 and earlier lack minimap support.
