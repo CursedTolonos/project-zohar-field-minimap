@@ -10,9 +10,13 @@ Adds a top-right minimap during exploration in Xenosaga Episodes I, II, and III.
 
 *Episode III — The white arrow shows which way you’re facing at the junction. Click any screenshot for a larger view.*
 
-| Episode I · On foot | Episode II · In an E.S. |
-|:---:|:---:|
-| [![Episode I showing the outline of a small room beside the player arrow](screenshots/episode-1.png)](screenshots/episode-1.png) | [![Episode II showing the minimap while piloting an E.S. on a city street](screenshots/episode-2.png)](screenshots/episode-2.png) |
+[![Episode I showing Shion on a street with side paths and green character markers on the minimap](screenshots/episode-1.png)](screenshots/episode-1.png)
+
+*Episode I — See where the street branches off and how many people are just around the corner.*
+
+[![Episode II showing an E.S. on a narrow walkway with branching routes and two yellow markers on the minimap](screenshots/episode-2.png)](screenshots/episode-2.png)
+
+*Episode II — The camera shows one corner of the walkway. The minimap shows the turns and side paths ahead.*
 
 ## Compatibility
 
