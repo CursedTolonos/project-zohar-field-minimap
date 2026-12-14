@@ -18,9 +18,20 @@ Adds a top-right minimap during exploration in Xenosaga Episodes I, II, and III.
 
 *Episode II — The camera shows one corner of the walkway. The minimap shows the turns and side paths ahead.*
 
+## Reading the map
+
+| Marker | Meaning |
+| --- | --- |
+| White arrow | You, pointing the way you're facing |
+| Green arrow | Other characters |
+| Yellow arrow | Enemies |
+| Flashing red arrow | An alerted enemy (Episode I only) |
+
+Lighter areas are floors you can walk on, and bright lines mark their edges. The map is hidden during cutscenes and battles.
+
 ## Compatibility
 
-**Tested with the official [Project Zohar 0.1.3](https://github.com/OpokXeno/project-zohar/releases/tag/0.1.3) Windows build in all three episodes.** This download includes all three mod packs. No custom executable is needed. Version 0.1.2 and earlier lack minimap support.
+**Tested with the official Project Zohar [0.1.3](https://github.com/OpokXeno/project-zohar/releases/tag/0.1.3) and [0.1.5](https://github.com/OpokXeno/project-zohar/releases/tag/0.1.5) Windows builds in all three episodes.** This download includes all three mod packs. No custom executable is needed. Version 0.1.2 and earlier lack minimap support.
 
 ## Install
 
